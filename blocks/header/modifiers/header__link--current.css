@@ -1,0 +1,5 @@
+/* Текущая страница: жирное начертание и жёлтая линия (не только цвет) */
+.header__link--current {
+  font-weight: 600;
+  border-bottom-color: var(--color-accent);
+}

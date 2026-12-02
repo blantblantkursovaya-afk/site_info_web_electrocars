@@ -1,0 +1,8 @@
+.footer__link {
+  color: var(--color-text-on-primary);
+  text-decoration: underline;
+}
+
+.footer__link:focus-visible {
+  outline-color: var(--color-accent);
+}
