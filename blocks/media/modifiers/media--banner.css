@@ -1,0 +1,9 @@
+/* Широкая обрезанная картинка-баннер */
+.media--banner {
+  margin-bottom: var(--space-5);
+}
+
+.media--banner .media__img {
+  aspect-ratio: 21 / 9;
+  object-fit: cover;
+}

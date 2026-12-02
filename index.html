@@ -29,7 +29,8 @@
   <main id="main">
     <!-- 1. Первый экран [данные] -->
     <section class="hero" aria-labelledby="hero-title" data-data-section>
-      <div class="container">
+      <div class="container split">
+        <div class="split__text">
         <h1 id="hero-title">Рынок электромобилей в мире и по странам</h1>
         <div data-state="loading"><p class="status" role="status">Загрузка данных…</p></div>
         <div data-state="error" hidden>
@@ -42,6 +43,10 @@
           <p class="hero__lead" data-hero-lead></p>
           <p class="hero__note">Данные Международного энергетического агентства (МЭА). Значения за последний год могут быть предварительными.</p>
         </div>
+        </div>
+        <figure class="media split__media">
+          <img class="media__img" src="images/hero-city-800.webp" srcset="images/hero-city-480.webp 480w, images/hero-city-800.webp 800w, images/hero-city-1200.webp 1200w, images/hero-city-1600.webp 1600w" sizes="(min-width: 48em) 40vw, 100vw" width="1600" height="900" alt="Электромобиль на городской улице" fetchpriority="high">
+        </figure>
       </div>
     </section>
 
@@ -77,9 +82,14 @@
 
     <!-- 3. Как устроен рынок -->
     <section class="section section--alt" aria-labelledby="how-title">
-      <div class="container">
+      <div class="container split">
+        <div class="split__text">
         <h2 class="section__title" id="how-title">Как устроен рынок электромобилей</h2>
         <p>Электромобили различаются устройством, и от этого зависят и покупки, и статистика. Одни работают только от аккумулятора и заряжаются от сети, другие сочетают двигатель внутреннего сгорания с батареей, третьи получают ток из водорода. МЭА собирает данные о продажах таких машин по странам и годам, чтобы рынки можно было сравнивать. Важно различать число проданных автомобилей и долю электромобилей среди всех новых легковых машин: крупная страна может лидировать по числу продаж, но отставать по доле. Поэтому на этой странице показаны оба показателя: по ним видно, где электромобили только набирают популярность, а где уже стали обычным выбором. История рынка показана с 2010 по 2024 год.</p>
+        </div>
+        <figure class="media split__media">
+          <img class="media__img" src="images/home-charging-800.webp" srcset="images/home-charging-480.webp 480w, images/home-charging-800.webp 800w, images/home-charging-1200.webp 1200w" sizes="(min-width: 48em) 40vw, 100vw" width="1200" height="800" alt="Зарядка электромобиля на городской станции" loading="lazy">
+        </figure>
       </div>
     </section>
 
@@ -95,6 +105,9 @@
           </p>
         </div>
         <div data-state="content" hidden>
+          <figure class="media media--banner">
+            <img class="media__img" src="images/home-fleet-800.webp" srcset="images/home-fleet-480.webp 480w, images/home-fleet-800.webp 800w, images/home-fleet-1200.webp 1200w" sizes="(min-width: 80em) 1100px, 100vw" width="1200" height="800" alt="Ряд электромобилей у зарядного хаба" loading="lazy">
+          </figure>
           <ul class="grid grid--3" data-leaders></ul>
         </div>
       </div>
