@@ -1,0 +1,6 @@
+/* 1 колонка на телефоне, 3 колонки от 768 px */
+@media (min-width: 48em) {
+  .grid--3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

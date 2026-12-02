@@ -4,3 +4,11 @@
 @import url("blocks/button/button.css");
 @import url("blocks/header/header.css");
 @import url("blocks/footer/footer.css");
+@import url("blocks/section/section.css");
+@import url("blocks/hero/hero.css");
+@import url("blocks/grid/grid.css");
+@import url("blocks/stat/stat.css");
+@import url("blocks/card/card.css");
+@import url("blocks/faq/faq.css");
+@import url("blocks/cta/cta.css");
+@import url("blocks/status/status.css");

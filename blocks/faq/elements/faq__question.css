@@ -1,0 +1,6 @@
+.faq__question {
+  padding: var(--space-4);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  cursor: pointer;
+}

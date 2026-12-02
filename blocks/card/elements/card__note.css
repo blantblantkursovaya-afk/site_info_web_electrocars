@@ -1,0 +1,4 @@
+.card__note {
+  margin: 0 0 var(--space-4);
+  font-size: 0.9rem;
+}

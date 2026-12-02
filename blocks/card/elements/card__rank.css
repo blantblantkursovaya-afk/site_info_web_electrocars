@@ -1,0 +1,6 @@
+.card__rank {
+  margin: 0 0 var(--space-2);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--color-secondary);
+}

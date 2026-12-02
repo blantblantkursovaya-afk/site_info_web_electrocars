@@ -1,0 +1,9 @@
+@import url("modifiers/status--error.css");
+
+.status {
+  margin: 0;
+  padding: var(--space-4);
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius);
+  background-color: var(--color-surface);
+}

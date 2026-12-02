@@ -1,0 +1,12 @@
+@import url("elements/faq__question.css");
+@import url("elements/faq__answer.css");
+
+.faq {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background-color: var(--color-surface);
+}
+
+.faq + .faq {
+  margin-top: var(--space-3);
+}

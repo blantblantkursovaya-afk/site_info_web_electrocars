@@ -1,0 +1,10 @@
+@import url("elements/stat__value.css");
+@import url("elements/stat__label.css");
+
+.stat {
+  padding: var(--space-5);
+  border: 1px solid var(--color-border);
+  border-left: 6px solid var(--color-accent);
+  border-radius: var(--radius);
+  background-color: var(--color-surface);
+}
