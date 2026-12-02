@@ -1,0 +1,4 @@
+/* Белая подложка секции для чередования с фоном страницы */
+.section--alt {
+  background-color: var(--color-surface);
+}

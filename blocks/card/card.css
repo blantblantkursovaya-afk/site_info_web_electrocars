@@ -1,0 +1,14 @@
+@import url("elements/card__rank.css");
+@import url("elements/card__title.css");
+@import url("elements/card__value.css");
+@import url("elements/card__note.css");
+@import url("elements/card__link.css");
+
+.card {
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-5);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background-color: var(--color-bg);
+}

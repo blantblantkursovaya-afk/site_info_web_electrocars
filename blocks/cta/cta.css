@@ -1,0 +1,13 @@
+@import url("elements/cta__text.css");
+
+.cta {
+  padding: var(--space-6) var(--space-5);
+  border-radius: var(--radius);
+  background-color: var(--color-secondary);
+  color: var(--color-text-on-primary);
+}
+
+.cta h2 {
+  margin: 0 0 var(--space-3);
+  color: var(--color-text-on-primary);
+}

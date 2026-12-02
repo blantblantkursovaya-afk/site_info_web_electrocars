@@ -1,0 +1,12 @@
+@import url("elements/section__title.css");
+@import url("modifiers/section--alt.css");
+
+.section {
+  padding-block: var(--space-6);
+}
+
+@media (min-width: 48em) {
+  .section {
+    padding-block: var(--space-7);
+  }
+}

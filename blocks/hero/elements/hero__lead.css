@@ -1,0 +1,5 @@
+.hero__lead {
+  margin: 0 0 var(--space-4);
+  max-width: 48rem;
+  font-size: 1.15rem;
+}
