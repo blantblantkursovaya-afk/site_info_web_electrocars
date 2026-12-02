@@ -1,0 +1,10 @@
+@import url("elements/footer__inner.css");
+@import url("elements/footer__text.css");
+@import url("elements/footer__link.css");
+
+.footer {
+  margin-top: var(--space-8);
+  background-color: var(--color-secondary);
+  color: var(--color-text-on-primary);
+  font-size: 0.9rem;
+}

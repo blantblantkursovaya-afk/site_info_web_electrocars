@@ -1,0 +1,17 @@
+.header__logo {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--color-text-on-primary);
+  text-decoration: none;
+}
+
+.header__logo::before {
+  content: "";
+  display: inline-block;
+  width: 0.75rem;
+  height: 0.75rem;
+  margin-right: var(--space-2);
+  border-radius: 50%;
+  background-color: var(--color-accent);
+}

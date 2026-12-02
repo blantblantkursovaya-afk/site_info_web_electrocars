@@ -1,0 +1,15 @@
+.header__link {
+  display: inline-block;
+  padding-block: var(--space-1);
+  border-bottom: 3px solid transparent;
+  color: var(--color-text-on-primary);
+  text-decoration: none;
+}
+
+.header__link:hover {
+  border-bottom-color: var(--color-text-on-primary);
+}
+
+.header__link:focus-visible {
+  outline-color: var(--color-accent);
+}

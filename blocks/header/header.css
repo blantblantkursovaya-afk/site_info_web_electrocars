@@ -1,0 +1,10 @@
+@import url("elements/header__inner.css");
+@import url("elements/header__logo.css");
+@import url("elements/header__nav.css");
+@import url("elements/header__link.css");
+@import url("modifiers/header__link--current.css");
+
+.header {
+  background-color: var(--color-secondary);
+  color: var(--color-text-on-primary);
+}
