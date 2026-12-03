@@ -2,6 +2,7 @@ import { loadJSON } from './data.js';
 import { formatInt, formatPercent, NO_DATA } from './format.js';
 import { applyDefaults, stackedSalesChart, shareLineChart } from './charts.js';
 import { isFavorite, toggleFavorite } from './favorites.js';
+import './modal.js';
 
 const section = (name) => document.querySelector(`[data-data-section="${name}"]`);
 const $ = (selector) => document.querySelector(selector);
