@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>О данных: рынок электромобилей</title>
+  <meta name="description" content="Источник, подготовка, ограничения и глоссарий набора данных МЭА об электромобилях.">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "Global EV Data Explorer 2025: продажи, доля и парк электромобилей",
+    "description": "Годовые данные Международного энергетического агентства о продажах, доле в продажах и парке электромобилей по странам и регионам мира за 2010–2024 годы, а также точка сценария STEPS на 2030 год.",
+    "url": "https://www.kaggle.com/datasets/padmapiyush/global-electric-vehicle-dataset-2023",
+    "sameAs": "https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer",
+    "creator": {"@type": "Organization", "name": "Международное энергетическое агентство (IEA)"},
+    "license": "https://opensource.org/license/mit",
+    "temporalCoverage": "2010/2024",
+    "inLanguage": "ru",
+    "keywords": ["электромобили", "BEV", "PHEV", "FCEV", "продажи", "МЭА"]
+  }
+  </script>
+</head>
+<body>
+  <a class="visually-hidden" href="#main">Перейти к основному содержимому</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="header__logo" href="index.html">Рынок электромобилей</a>
+      <nav aria-label="Основная навигация">
+        <ul class="header__nav">
+          <li><a class="header__link" href="index.html">Главная</a></li>
+          <li><a class="header__link" href="countries.html">Страны</a></li>
+          <li><a class="header__link" href="powertrains.html">Типы</a></li>
+          <li><a class="header__link" href="scenarios.html">Сценарии</a></li>
+          <li><a class="header__link" href="compare.html">Сравнение</a></li>
+          <li><a class="header__link header__link--current" href="about.html" aria-current="page">О данных</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Первый экран -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container split">
+        <div class="split__text">
+          <h1 id="hero-title">О данных и проекте</h1>
+          <p class="hero__lead">Сайт построен на открытом наборе Международного энергетического агентства (МЭА) о продажах, доле и парке электромобилей. Здесь описано, откуда взяты числа и какие у них ограничения.</p>
+        </div>
+        <figure class="media split__media">
+          <img class="media__img" src="images/about-data-800.webp" srcset="images/about-data-480.webp 480w, images/about-data-800.webp 800w, images/about-data-1200.webp 1200w" sizes="(min-width: 48em) 40vw, 100vw" width="1200" height="600" alt="Схема подготовки данных: от таблицы к графикам" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2. Источник -->
+    <section class="section" aria-labelledby="source-title">
+      <div class="container">
+        <h2 class="section__title" id="source-title">Источник данных</h2>
+        <p>Первоисточник — Global EV Data Explorer МЭА, данные к докладу Global EV Outlook 2025. Мы взяли копию набора, опубликованную на Kaggle под названием Global Electric Vehicle Dataset; лицензия этой копии — MIT. Условия использования данных самого МЭА указаны на его страницах, и при повторном использовании их нужно соблюдать. Сайт показывает историю за 2010–2024 годы; значения за последний год могут быть предварительными.</p>
+        <p>В наборе три показателя: продажи новых легковых электромобилей в штуках, их долю в продажах новых легковых автомобилей и парк — все электромобили на дорогах на конец года. Продажи разделены на типы BEV, PHEV и FCEV, а для регионов есть и другие виды транспорта: автобусы, фургоны и грузовики.</p>
+        <p><button class="button" type="button" data-modal="source">Источник и лицензия</button></p>
+      </div>
+    </section>
+
+    <!-- 3. Подготовка -->
+    <section class="section section--alt" aria-labelledby="prep-title">
+      <div class="container">
+        <h2 class="section__title" id="prep-title">Как подготовлены данные</h2>
+        <ol>
+          <li>Из исходной таблицы удалены 12 полных дубликатов строк.</li>
+          <li>Девять сводных строк (мир, регионы и ЕС) отделены от стран и хранятся как агрегаты.</li>
+          <li>В каталог вошли 52 страны, по которым есть не менее пяти лет наблюдений.</li>
+          <li>Таблица разбита на четыре файла JSON, которые страницы загружают через fetch.</li>
+          <li>Отсутствующие значения сохранены как null и показаны на сайте словами «нет данных», а не нулём.</li>
+        </ol>
+        <p>Скрипт подготовки лежит в репозитории, поэтому каждый шаг можно повторить и получить те же файлы из исходной таблицы. Мы не пересчитываем значения МЭА и не строим собственных оценок: меняется только форма хранения, а числа остаются прежними.</p>
+      </div>
+    </section>
+
+    <!-- 4. Ограничения -->
+    <section class="section" aria-labelledby="limits-title">
+      <div class="container">
+        <h2 class="section__title" id="limits-title">Ограничения</h2>
+        <p>В наборе нет промежуточных лет сценария между 2024 и 2030 годами, поэтому сценарная линия лишь соединяет две точки. Нет также сценария APS и точки 2035 года. Доли часто округлены до целых процентов. Страны с короткой историей в каталог не попали. Сайт не даёт прогнозов и инвестиционных советов: это учебный проект по открытым данным.</p>
+        <p><button class="button" type="button" data-modal="history">Как читать историю и сценарий</button></p>
+      </div>
+    </section>
+
+    <!-- 5. Глоссарий -->
+    <section class="section section--alt" aria-labelledby="glossary-title">
+      <div class="container">
+        <h2 class="section__title" id="glossary-title">Глоссарий</h2>
+        <dl class="glossary">
+          <dt>BEV</dt>
+          <dd>Battery electric vehicle, чисто электрический автомобиль. Он работает только от тяговой батареи и электродвигателя, не имеет двигателя внутреннего сгорания и заряжается от внешней сети. В данных МЭА это самая массовая категория легковых электромобилей по числу продаж.</dd>
+          <dt>PHEV</dt>
+          <dd>Plug-in hybrid electric vehicle, подключаемый гибрид. У него есть и батарея, которую можно зарядить от розетки, и двигатель внутреннего сгорания. Он способен проезжать часть пути на электричестве, а дальше работать на топливе. В статистике считается отдельным типом.</dd>
+          <dt>FCEV</dt>
+          <dd>Fuel cell electric vehicle, электромобиль на топливных элементах. Он получает электричество из водорода прямо на борту автомобиля, а выхлопом служит водяной пар. В наборе таких машин очень мало, поэтому их доля в мировых продажах составляет менее десятой доли процента.</dd>
+          <dt>Продажи</dt>
+          <dd>Число новых легковых электромобилей, проданных в стране за календарный год, в штуках. В нашем наборе общая сумма считается как BEV плюс PHEV плюс FCEV. Показатель зависит от размера рынка, поэтому его нельзя оценивать отдельно от доли в продажах.</dd>
+          <dt>Доля в продажах</dt>
+          <dd>Какую часть всех проданных за год новых легковых автомобилей составляют электромобили, в процентах. Показатель позволяет сравнивать страны разного размера: небольшая страна может иметь высокую долю при малом числе продаж. В данных МЭА значения часто округлены до целых.</dd>
+          <dt>Парк</dt>
+          <dd>Число электромобилей, которые уже эксплуатируются в стране на конец года, в штуках. Парк накапливается из продаж прошлых лет, поэтому он растёт медленнее, чем доля в продажах, и показывает фактическое присутствие электромобилей на дорогах, а не только текущий спрос покупателей.</dd>
+          <dt>Агрегат</dt>
+          <dd>Сводная строка набора, объединяющая много стран: например «Мир», «Европа» или «Страны ЕС». Агрегаты нельзя складывать со странами, иначе одни и те же машины попадут в сумму дважды. На сайте регионы и страны показываются раздельно и не сравниваются между собой.</dd>
+          <dt>Сценарий STEPS</dt>
+          <dd>Stated Policies Scenario, сценарий объявленных мер политики от МЭА. Он описывает, что произойдёт, если страны выполнят уже принятые решения. Это не прогноз развития рынка и не рекомендация. В наборе есть одна точка этого сценария на 2030 год.</dd>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 6. Авторы и лицензии -->
+    <section class="section" aria-labelledby="credits-title">
+      <div class="container">
+        <h2 class="section__title" id="credits-title">Авторы, лицензии и изображения</h2>
+        <p>Автор проекта: [НУЖНО: ФИО студента, группа]. Код сайта — лицензия MIT. Шрифты Montserrat и Open Sans — SIL Open Font License. Графики построены библиотекой Chart.js (лицензия MIT), файл лежит в папке vendor. Изображения: [НУЖНО: источник и лицензия каждого изображения].</p>
+      </div>
+    </section>
+
+    <!-- 7. Переход -->
+    <section class="section section--alt" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta">
+          <h2 id="cta-title">Вернуться к рынку</h2>
+          <p class="cta__text">Теперь, когда понятно, откуда числа, посмотрите, как менялся рынок электромобилей в мире и по странам.</p>
+          <a class="button button--accent" href="index.html">На главную</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__text">
+        Данные: <a class="footer__link" href="https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer">Международное энергетическое агентство, Global EV Data Explorer</a>.
+      </p>
+      <p class="footer__text">
+        Набор на Kaggle: <a class="footer__link" href="https://www.kaggle.com/datasets/padmapiyush/global-electric-vehicle-dataset-2023">Global Electric Vehicle Dataset</a> (лицензия набора: MIT). Условия использования первоисточника указаны на странице МЭА.
+      </p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/modal.js"></script>
+</body>
+</html>
