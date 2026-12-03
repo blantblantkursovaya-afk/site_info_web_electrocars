@@ -1,0 +1,20 @@
+.glossary {
+  display: grid;
+  gap: var(--space-2) var(--space-5);
+  margin: 0;
+}
+
+.glossary dt {
+  font-family: var(--font-heading);
+  font-weight: 700;
+}
+
+.glossary dd {
+  margin: 0 0 var(--space-4);
+}
+
+@media (min-width: 48em) {
+  .glossary {
+    grid-template-columns: 12rem 1fr;
+  }
+}
