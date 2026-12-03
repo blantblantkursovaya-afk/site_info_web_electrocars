@@ -1,0 +1,7 @@
+@import url("elements/table__cell.css");
+
+/* Таблица сравнения: на узких экранах каждая строка превращается в карточку (подпись из data-label) */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
