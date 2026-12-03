@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сравнение стран по рынку электромобилей</title>
+  <meta name="description" content="Сравнение двух стран по продажам, доле и парку электромобилей по данным МЭА.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="visually-hidden" href="#main">Перейти к основному содержимому</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="header__logo" href="index.html">Рынок электромобилей</a>
+      <nav aria-label="Основная навигация">
+        <ul class="header__nav">
+          <li><a class="header__link" href="index.html">Главная</a></li>
+          <li><a class="header__link" href="countries.html">Страны</a></li>
+          <li><a class="header__link" href="powertrains.html">Типы</a></li>
+          <li><a class="header__link" href="scenarios.html">Сценарии</a></li>
+          <li><a class="header__link header__link--current" href="compare.html" aria-current="page">Сравнение</a></li>
+          <li><a class="header__link" href="about.html">О данных</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Первый экран -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container split">
+        <div class="split__text">
+          <h1 id="hero-title">Сравнение двух стран по рынку электромобилей</h1>
+          <p class="hero__lead">Выберите две страны и посмотрите рядом, сколько электромобилей в них продано, какую долю они занимают в новых продажах и сколько машин уже ездит по дорогам.</p>
+          <p class="hero__note">Сравнение строится на данных Международного энергетического агентства за последний доступный год. Если по стране нет значения, вы увидите «нет данных».</p>
+        </div>
+        <figure class="media split__media">
+          <img class="media__img" src="images/compare-balance-800.webp" srcset="images/compare-balance-480.webp 480w, images/compare-balance-800.webp 800w, images/compare-balance-1200.webp 1200w" sizes="(min-width: 48em) 40vw, 100vw" width="1200" height="600" alt="Весы, на которых сравниваются два рынка электромобилей" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2. Выбор и таблица [данные] -->
+    <section class="section" aria-labelledby="table-title" data-data-section>
+      <div class="container">
+        <h2 class="section__title" id="table-title">Показатели рядом</h2>
+        <div data-state="loading"><p class="status" role="status">Загрузка данных…</p></div>
+        <div data-state="error" hidden>
+          <p class="status status--error" role="alert"><strong>Ошибка.</strong> <span data-error-text></span>
+            <button class="button" type="button" data-retry>Повторить</button></p>
+        </div>
+        <div data-state="content" hidden>
+          <form class="toolbar" aria-label="Выбор стран для сравнения">
+            <div class="field">
+              <label class="field__label" for="country-a">Первая страна</label>
+              <select class="field__control" id="country-a"></select>
+            </div>
+            <div class="field">
+              <label class="field__label" for="country-b">Вторая страна</label>
+              <select class="field__control" id="country-b"></select>
+            </div>
+          </form>
+          <p class="status status--error" data-same hidden role="status"></p>
+          <table class="table">
+            <caption class="visually-hidden">Сравнение двух стран по продажам, доле и парку электромобилей</caption>
+            <thead><tr><th class="table__cell table__cell--head" scope="col">Показатель</th><th class="table__cell table__cell--head" scope="col" data-col-a></th><th class="table__cell table__cell--head" scope="col" data-col-b></th></tr></thead>
+            <tbody data-table-body></tbody>
+          </table>
+          <p class="note" data-difference></p>
+          <p><a class="button" data-link-a href="countries.html">Карточка первой страны</a> <a class="button" data-link-b href="countries.html">Карточка второй страны</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. График долей [данные] -->
+    <section class="section section--alt" aria-labelledby="chart-title" data-data-section>
+      <div class="container">
+        <h2 class="section__title" id="chart-title">Как менялась доля электромобилей</h2>
+        <div data-state="loading"><p class="status" role="status">Загрузка данных…</p></div>
+        <div data-state="error" hidden>
+          <p class="status status--error" role="alert"><strong>Ошибка.</strong> <span data-error-text></span>
+            <button class="button" type="button" data-retry>Повторить</button></p>
+        </div>
+        <div data-state="content" hidden>
+          <figure class="chart">
+            <div class="chart__canvas"><canvas data-chart-compare role="img" aria-label="Линейный график: доля электромобилей в продажах новых легковых автомобилей по годам для двух выбранных стран"></canvas></div>
+            <figcaption class="chart__conclusion" data-conclusion-compare></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Как сравнивать -->
+    <section class="section" aria-labelledby="how-title">
+      <div class="container">
+        <h2 class="section__title" id="how-title">Как правильно сравнивать рынки</h2>
+        <p>Страны сильно отличаются по размеру, поэтому одних продаж в штуках недостаточно. Небольшая страна может продавать немного машин, но почти все они будут электрическими. И наоборот, огромный рынок способен продавать миллионы электромобилей, которые составляют лишь заметную часть общих покупок. Чтобы не ошибиться, смотрите сразу на три показателя: продажи за год, долю в новых продажах и парк, то есть все электромобили, которые уже ездят по дорогам.</p>
+        <p>Годы для разных показателей могут не совпадать: в ячейке рядом со значением указан год, к которому оно относится. Типы BEV, PHEV и FCEV тоже показаны отдельно, потому что у разных стран их соотношение различается.</p>
+        <p><button class="button" type="button" data-modal="metric">Что означают показатели</button> <button class="button" type="button" data-modal="types">Типы электромобилей</button></p>
+      </div>
+    </section>
+
+    <!-- 5. FAQ -->
+    <section class="section section--alt" aria-labelledby="faq-title">
+      <div class="container">
+        <h2 class="section__title" id="faq-title">Частые вопросы о сравнении</h2>
+        <details class="faq"><summary class="faq__question">Почему у страны «нет данных»?</summary>
+          <p class="faq__answer">В исходном наборе МЭА для некоторых стран и типов электромобилей значения за год отсутствуют. Мы не заменяем их нулём, потому что отсутствие записи не означает, что продаж не было.</p></details>
+        <details class="faq"><summary class="faq__question">Можно ли сравнивать страны с регионами?</summary>
+          <p class="faq__answer">Нет. Регионы и мировой итог являются суммами по многим странам, поэтому на этой странице они не смешиваются со странами. Мировые данные смотрите в разделе «Типы».</p></details>
+        <details class="faq"><summary class="faq__question">Это прогноз развития рынков?</summary>
+          <p class="faq__answer">Нет. На странице показана только история наблюдений. Сценарии МЭА вынесены в отдельный раздел и подписаны как сценарии, а не прогнозы.</p></details>
+      </div>
+    </section>
+
+    <!-- 6. Переход -->
+    <section class="section" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta">
+          <h2 id="cta-title">Откуда взяты данные</h2>
+          <p class="cta__text">Узнайте, как подготовлен набор, какие страны в него вошли и чем ограничено сравнение.</p>
+          <a class="button button--accent" href="about.html">Перейти к описанию данных</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__text">
+        Данные: <a class="footer__link" href="https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer">Международное энергетическое агентство, Global EV Data Explorer</a>.
+      </p>
+      <p class="footer__text">
+        Набор на Kaggle: <a class="footer__link" href="https://www.kaggle.com/datasets/padmapiyush/global-electric-vehicle-dataset-2023">Global Electric Vehicle Dataset</a> (лицензия набора: MIT). Условия использования первоисточника указаны на странице МЭА.
+      </p>
+    </div>
+  </footer>
+
+  <script src="vendor/chart.umd.js"></script>
+  <script type="module" src="js/compare.js"></script>
+</body>
+</html>

@@ -142,3 +142,29 @@ export function scenarioChart(canvas, labels, history, scenario, yTitle, region)
     },
   });
 }
+
+// Две линии долей для сравнения двух стран; цвета и маркеры различаются (не только цветом).
+export function compareShareChart(canvas, years, a, b) {
+  destroyChart(canvas);
+  const make = (item, color, style) => ({
+    label: item.label,
+    data: item.values,
+    borderColor: color,
+    backgroundColor: color,
+    borderWidth: 3,
+    pointRadius: 4,
+    pointStyle: style,
+    spanGaps: false,
+    tension: 0.2,
+  });
+  return new Chart(canvas, {
+    type: 'line',
+    data: { labels: years, datasets: [make(a, COLORS.BEV, 'circle'), make(b, COLORS.PHEV, 'rectRot')] },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      scales: { y: { beginAtZero: true, title: { display: true, text: '% от продаж новых легковых' } } },
+      plugins: { legend: { position: 'bottom' } },
+    },
+  });
+}
