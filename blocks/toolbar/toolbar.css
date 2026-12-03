@@ -1,0 +1,10 @@
+.toolbar {
+  display: grid;
+  gap: var(--space-4);
+}
+
+@media (min-width: 48em) {
+  .toolbar {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

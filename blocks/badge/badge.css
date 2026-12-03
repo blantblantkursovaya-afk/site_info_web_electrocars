@@ -1,0 +1,11 @@
+/* Метка «в избранном»: текст + жёлтый маркер */
+.badge {
+  display: inline-block;
+  margin: 0 0 var(--space-2);
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius);
+  background-color: var(--color-accent);
+  color: var(--color-text);
+  font-size: 0.85rem;
+  font-weight: 600;
+}

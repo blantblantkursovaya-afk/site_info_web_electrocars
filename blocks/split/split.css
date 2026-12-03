@@ -1,0 +1,14 @@
+@import url("elements/split__text.css");
+@import url("elements/split__media.css");
+
+.split {
+  display: grid;
+  gap: var(--space-5);
+}
+
+@media (min-width: 48em) {
+  .split {
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+  }
+}

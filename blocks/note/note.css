@@ -1,0 +1,15 @@
+/* Врезка с пояснением */
+.note {
+  padding: var(--space-4) var(--space-5);
+  border-left: 6px solid var(--color-accent);
+  border-radius: var(--radius);
+  background-color: var(--color-surface);
+}
+
+.note > :first-child {
+  margin-top: 0;
+}
+
+.note > :last-child {
+  margin-bottom: 0;
+}

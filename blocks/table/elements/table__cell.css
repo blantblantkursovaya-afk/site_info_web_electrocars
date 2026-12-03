@@ -1,0 +1,40 @@
+.table__cell {
+  padding: var(--space-3);
+  border-bottom: 1px solid var(--color-border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.table__cell--head {
+  font-family: var(--font-heading);
+  font-weight: 700;
+}
+
+@media (max-width: 47.99em) {
+  .table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .table,
+  .table tbody,
+  .table tr,
+  .table td,
+  .table th {
+    display: block;
+  }
+
+  .table tr {
+    margin-bottom: var(--space-4);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+  }
+
+  .table td[data-label]::before {
+    content: attr(data-label) ": ";
+    font-weight: 700;
+  }
+}

@@ -1,0 +1,10 @@
+.chart__canvas {
+  position: relative;
+  height: 18rem;
+}
+
+@media (min-width: 48em) {
+  .chart__canvas {
+    height: 24rem;
+  }
+}

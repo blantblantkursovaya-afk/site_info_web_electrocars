@@ -1,0 +1,14 @@
+@import url("elements/summary__item.css");
+
+.summary {
+  display: grid;
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+}
+
+@media (min-width: 48em) {
+  .summary {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

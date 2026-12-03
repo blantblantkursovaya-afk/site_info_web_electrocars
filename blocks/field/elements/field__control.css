@@ -1,0 +1,9 @@
+.field__control {
+  width: 100%;
+  padding: var(--space-3);
+  border: 2px solid var(--color-secondary);
+  border-radius: var(--radius);
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+}

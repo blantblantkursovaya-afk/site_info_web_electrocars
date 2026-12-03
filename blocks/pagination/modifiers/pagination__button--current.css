@@ -1,0 +1,6 @@
+/* Текущая страница: заливка и подчёркивание (не только цвет) */
+.pagination__button.pagination__button--current {
+  background-color: var(--color-secondary);
+  color: var(--color-text-on-primary);
+  text-decoration: underline;
+}
