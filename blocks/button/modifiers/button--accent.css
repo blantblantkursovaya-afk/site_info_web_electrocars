@@ -1,11 +1,11 @@
 /* Жёлтая кнопка: только с тёмным текстом (контраст 9,6:1) */
-.button--accent {
+.button.button--accent {
   background-color: var(--color-accent);
   border-color: var(--color-accent);
   color: var(--color-text);
 }
 
-.button--accent:hover {
+.button.button--accent:hover {
   background-color: var(--color-text);
   border-color: var(--color-text);
   color: var(--color-accent);

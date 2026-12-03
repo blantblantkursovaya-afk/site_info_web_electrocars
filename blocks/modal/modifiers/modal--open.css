@@ -1,0 +1,4 @@
+/* Селектор усилен: базовое правило .modal идёт в файле после @import и иначе перекрыло бы display */
+.modal.modal--open {
+  display: flex;
+}
