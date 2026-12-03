@@ -81,3 +81,64 @@ export function shareLineChart(canvas, years, values, label) {
     },
   });
 }
+
+// Горизонтальные столбцы: продажи по видам транспорта за год (логарифмическая шкала, т.к. значения различаются на порядки).
+export function modesBarChart(canvas, labels, values, unitLabel) {
+  destroyChart(canvas);
+  return new Chart(canvas, {
+    type: 'bar',
+    data: {
+      labels,
+      datasets: [{ label: unitLabel, data: values, backgroundColor: COLORS.BEV, borderColor: '#1F2933', borderWidth: 1 }],
+    },
+    options: {
+      indexAxis: 'y',
+      responsive: true,
+      maintainAspectRatio: false,
+      scales: {
+        x: { type: 'logarithmic', title: { display: true, text: `${unitLabel} (логарифмическая шкала)` } },
+      },
+      plugins: { legend: { display: false } },
+    },
+  });
+}
+
+// История (сплошная линия) и точка сценария STEPS (пунктир, другой маркер). labels: годы подряд 2010..2030.
+export function scenarioChart(canvas, labels, history, scenario, yTitle, region) {
+  destroyChart(canvas);
+  return new Chart(canvas, {
+    type: 'line',
+    data: {
+      labels,
+      datasets: [
+        {
+          label: `История, ${region}`,
+          data: history,
+          borderColor: COLORS.share,
+          backgroundColor: COLORS.share,
+          borderWidth: 3,
+          pointStyle: 'circle',
+          pointRadius: 4,
+          spanGaps: false,
+        },
+        {
+          label: `Сценарий МЭА STEPS, ${region} (не прогноз)`,
+          data: scenario,
+          borderColor: COLORS.scenario,
+          backgroundColor: COLORS.scenario,
+          borderWidth: 3,
+          borderDash: [8, 6],
+          pointStyle: 'triangle',
+          pointRadius: 8,
+          spanGaps: true,
+        },
+      ],
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      scales: { y: { beginAtZero: true, title: { display: true, text: yTitle } } },
+      plugins: { legend: { position: 'bottom' } },
+    },
+  });
+}
