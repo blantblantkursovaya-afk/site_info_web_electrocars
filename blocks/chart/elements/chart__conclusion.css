@@ -1,0 +1,5 @@
+.chart__conclusion {
+  margin: var(--space-4) 0 0;
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-border);
+}

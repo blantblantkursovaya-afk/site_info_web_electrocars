@@ -18,3 +18,5 @@
 @import url("blocks/toolbar/toolbar.css");
 @import url("blocks/pagination/pagination.css");
 @import url("blocks/badge/badge.css");
+@import url("blocks/chart/chart.css");
+@import url("blocks/summary/summary.css");
