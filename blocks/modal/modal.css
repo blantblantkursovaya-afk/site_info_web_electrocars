@@ -1,0 +1,15 @@
+@import url("elements/modal__dialog.css");
+@import url("elements/modal__title.css");
+@import url("elements/modal__close.css");
+@import url("modifiers/modal--open.css");
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-4);
+  background-color: rgba(31, 41, 51, 0.7);
+}
