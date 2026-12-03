@@ -14,3 +14,7 @@
 @import url("blocks/status/status.css");
 @import url("blocks/media/media.css");
 @import url("blocks/split/split.css");
+@import url("blocks/field/field.css");
+@import url("blocks/toolbar/toolbar.css");
+@import url("blocks/pagination/pagination.css");
+@import url("blocks/badge/badge.css");

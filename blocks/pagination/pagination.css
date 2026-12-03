@@ -1,0 +1,7 @@
+@import url("elements/pagination__list.css");
+@import url("elements/pagination__button.css");
+@import url("modifiers/pagination__button--current.css");
+
+.pagination {
+  margin-top: var(--space-5);
+}

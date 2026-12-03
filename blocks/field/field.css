@@ -1,0 +1,9 @@
+@import url("elements/field__label.css");
+@import url("elements/field__control.css");
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}
