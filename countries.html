@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог стран: рынок электромобилей</title>
+  <meta name="description" content="Каталог стран с продажами электромобилей по данным МЭА: поиск, фильтр по региону, сортировка по доле и числу продаж.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="visually-hidden" href="#main">Перейти к основному содержимому</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="header__logo" href="index.html">Рынок электромобилей</a>
+      <nav aria-label="Основная навигация">
+        <ul class="header__nav">
+          <li><a class="header__link" href="index.html">Главная</a></li>
+          <li><a class="header__link header__link--current" href="countries.html" aria-current="page">Страны</a></li>
+          <li><a class="header__link" href="powertrains.html">Типы</a></li>
+          <li><a class="header__link" href="scenarios.html">Сценарии</a></li>
+          <li><a class="header__link" href="compare.html">Сравнение</a></li>
+          <li><a class="header__link" href="about.html">О данных</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container split">
+        <div class="split__text">
+          <h1 id="hero-title">Каталог стран: где электромобили продаются лучше всего</h1>
+          <p class="hero__lead">В каталоге собраны страны, по которым Международное энергетическое агентство публикует продажи легковых электромобилей не менее чем за пять лет. Найдите свою страну или отсортируйте список по доле электромобилей в продажах.</p>
+          <form role="search" aria-label="Поиск страны">
+            <div class="field">
+              <label class="field__label" for="search">Название страны</label>
+              <input class="field__control" id="search" type="search" placeholder="Например, Норвегия" autocomplete="off">
+            </div>
+          </form>
+        </div>
+        <figure class="media split__media">
+          <img class="media__img" src="images/countries-map-800.webp" srcset="images/countries-map-480.webp 480w, images/countries-map-800.webp 800w, images/countries-map-1200.webp 1200w" sizes="(min-width: 48em) 40vw, 100vw" width="1200" height="600" alt="Стилизованная карта мира" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="filters-title">
+      <div class="container">
+        <h2 class="section__title" id="filters-title">Фильтры и сортировка</h2>
+        <form class="toolbar" aria-label="Фильтры каталога">
+          <div class="field">
+            <label class="field__label" for="region">Регион</label>
+            <select class="field__control" id="region"><option value="">Все регионы</option></select>
+          </div>
+          <div class="field">
+            <label class="field__label" for="sort">Сортировка</label>
+            <select class="field__control" id="sort">
+              <option value="share-desc">По доле: от большей к меньшей</option>
+              <option value="share-asc">По доле: от меньшей к большей</option>
+              <option value="sales-desc">По числу продаж: от большего к меньшему</option>
+              <option value="name-asc">По названию: от А до Я</option>
+            </select>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="list-title" data-data-section>
+      <div class="container">
+        <h2 class="section__title" id="list-title">Страны</h2>
+        <div data-state="loading"><p class="status" role="status">Загрузка данных…</p></div>
+        <div data-state="error" hidden>
+          <p class="status status--error" role="alert">
+            <strong>Ошибка.</strong> <span data-error-text></span>
+            <button class="button" type="button" data-retry>Повторить</button>
+          </p>
+        </div>
+        <div data-state="content" hidden>
+          <p role="status" data-count></p>
+          <ul class="grid grid--3" data-list></ul>
+          <p class="status" data-empty hidden>По вашему запросу ничего не найдено. Измените название или выберите другой регион.</p>
+          <nav class="pagination" aria-label="Страницы каталога">
+            <ul class="pagination__list" data-pagination></ul>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="why-title">
+      <div class="container">
+        <h2 class="section__title" id="why-title">Почему число продаж и доля рынка рассказывают разное</h2>
+        <p>Число проданных электромобилей показывает масштаб рынка: в крупной стране оно велико почти всегда. Доля электромобилей среди всех новых легковых автомобилей показывает, насколько быстро рынок меняется. Небольшая страна с высокой долей может продавать меньше машин, чем большая страна с низкой долей. Поэтому в каталоге есть обе сортировки, а оба показателя указаны на каждой карточке. Значения за последний год могут быть предварительными, а у стран, где данных нет, вместо числа показано «нет данных».</p>
+        <p>Парк электромобилей отличается от продаж: это все машины, которые уже ездят по дорогам страны, а не только проданные за год. Парк растёт медленнее доли продаж, потому что новые электромобили добавляются к уже существующим автомобилям, а старые бензиновые и дизельные машины уходят с дорог постепенно.</p>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta">
+          <h2 id="cta-title">Сравните две страны</h2>
+          <p class="cta__text">Выберите две страны и посмотрите, чем отличаются их продажи, доля электромобилей и структура по типам.</p>
+          <a class="button button--accent" href="compare.html">Перейти к сравнению</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__text">
+        Данные: <a class="footer__link" href="https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer">Международное энергетическое агентство, Global EV Data Explorer</a>.
+      </p>
+      <p class="footer__text">
+        Набор на Kaggle: <a class="footer__link" href="https://www.kaggle.com/datasets/padmapiyush/global-electric-vehicle-dataset-2023">Global Electric Vehicle Dataset</a> (лицензия набора: MIT). Условия использования первоисточника указаны на странице МЭА.
+      </p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/countries.js"></script>
+</body>
+</html>
