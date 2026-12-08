@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Подготовка данных для сайта «Рынок электромобилей» (Google Colab).
+Подготовка данных для сайта «EV Data Hub» (Google Colab).
 Источник: EV Data Explorer 2025.xlsx, лист GEVO_EV_2025 (МЭА, Global EV Outlook 2025).
 Результат: data/countries.json, data/sales.json, data/world.json, data/scenarios.json
 Каждый шаг печатает контрольные цифры, чтобы их можно было сверить с требованиями (раздел 5.3).

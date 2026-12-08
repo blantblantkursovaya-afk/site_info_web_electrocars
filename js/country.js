@@ -115,7 +115,7 @@ async function init() {
     if (!country || !series) throw new Error(`Страны «${name}» нет в каталоге.`);
 
     applyDefaults();
-    document.title = `${country.name_ru}: продажи электромобилей`;
+    document.title = `${country.name_ru}: продажи электромобилей | EV Data Hub`;
     document.querySelectorAll('[data-country-name]').forEach((n) => { n.textContent = country.name_ru; });
     $('[data-sales]').textContent = formatInt(country.sales);
     $('[data-sales-year]').textContent = String(country.sales_year ?? NO_DATA);
