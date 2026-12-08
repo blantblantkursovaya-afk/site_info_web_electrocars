@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>О данных: рынок электромобилей</title>
   <meta name="description" content="Источник, подготовка, ограничения и глоссарий набора данных МЭА об электромобилях.">
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="style.css">
   <script type="application/ld+json">
   {
@@ -28,7 +29,11 @@
   <header class="header">
     <div class="container header__inner">
       <a class="header__logo" href="index.html">Рынок электромобилей</a>
-      <nav aria-label="Основная навигация">
+      <button class="header__toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+        <span class="header__toggle-icon" aria-hidden="true"></span>
+        <span class="header__toggle-text">Меню</span>
+      </button>
+      <nav class="header__menu" id="site-nav" aria-label="Основная навигация">
         <ul class="header__nav">
           <li><a class="header__link" href="index.html">Главная</a></li>
           <li><a class="header__link" href="countries.html">Страны</a></li>
@@ -146,5 +151,6 @@
   </footer>
 
   <script type="module" src="js/modal.js"></script>
+  <script type="module" src="js/nav.js"></script>
 </body>
 </html>
