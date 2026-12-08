@@ -1,8 +1,31 @@
+/* Блок навигации: на узком экране с JS скрыт и раскрывается кнопкой; без JS всегда виден */
+.header__menu {
+  flex-basis: 100%;
+}
+
 .header__nav {
   display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-2) var(--space-4);
+  flex-direction: column;
+  gap: var(--space-1);
   margin: 0;
   padding: 0;
   list-style: none;
+}
+
+.js .header .header__menu {
+  display: none;
+}
+
+@media (min-width: 64em) {
+  .header__menu,
+  .js .header .header__menu {
+    display: block;
+    flex-basis: auto;
+  }
+
+  .header__nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: var(--space-2) var(--space-4);
+  }
 }

@@ -1,7 +1,7 @@
 .header__logo {
   font-family: var(--font-heading);
   font-weight: 700;
-  font-size: 1.25rem;
+  font-size: 0.95rem;
   color: var(--color-text-on-primary);
   text-decoration: none;
 }
@@ -11,7 +11,13 @@
   display: inline-block;
   width: 0.75rem;
   height: 0.75rem;
-  margin-right: var(--space-2);
+  margin-right: var(--space-1);
   border-radius: 50%;
   background-color: var(--color-accent);
+}
+
+@media (min-width: 30em) {
+  .header__logo {
+    font-size: 1.25rem;
+  }
 }

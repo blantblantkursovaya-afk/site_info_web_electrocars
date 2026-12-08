@@ -1,0 +1,24 @@
+/* Меню раскрыто (специфичность усилена: правило .js .header .header__menu идёт позже по файлам) */
+.js .header.header--open .header__menu {
+  display: block;
+}
+
+.header.header--open .header__toggle-icon {
+  background-color: transparent;
+}
+
+.header.header--open .header__toggle-icon::before {
+  top: 0;
+  transform: rotate(45deg);
+}
+
+.header.header--open .header__toggle-icon::after {
+  top: 0;
+  transform: rotate(-45deg);
+}
+
+@media (min-width: 64em) {
+  .js .header.header--open .header__menu {
+    display: block;
+  }
+}

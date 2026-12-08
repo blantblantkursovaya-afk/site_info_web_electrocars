@@ -1,10 +1,16 @@
 @import url("elements/header__inner.css");
 @import url("elements/header__logo.css");
+@import url("elements/header__toggle.css");
 @import url("elements/header__nav.css");
 @import url("elements/header__link.css");
 @import url("modifiers/header__link--current.css");
+@import url("modifiers/header--open.css");
 
+/* Шапка закреплена: следует за прокруткой и всегда под рукой */
 .header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
   background-color: var(--color-secondary);
   color: var(--color-text-on-primary);
 }
