@@ -1,6 +1,6 @@
 # ПРИЛОЖЕНИЕ Б. Результаты сравнительного анализа аналогов
 
-Адреса сайтов: Global EV Data Explorer (МЭА) — https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer; Our World in Data — https://ourworldindata.org/electric-car-sales; EAFO — https://alternative-fuels-observatory.ec.europa.eu/transport-mode/road/european-union-eu27/country-comparison; разработанный сайт — https://blantblantkursovaya-afk.github.io/site_info_web_electrocars/.
+Адреса сайтов: Global EV Data Explorer (МЭА) — https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer; Our World in Data — https://ourworldindata.org/electric-car-sales; EAFO — https://alternative-fuels-observatory.ec.europa.eu/transport-mode/road/european-union-eu27/country-comparison; разработанный сайт EV Data Hub — https://blantblantkursovaya-afk.github.io/site_info_web_electrocars/.
 
 Оценка: 0 — не соответствует требованиям, 1 — соответствует частично, 2 — полностью соответствует. Значения проставлены по содержимому страниц, прочитанному на момент подготовки работы. Ячейки `[НУЖНО]` требуют визуальной проверки автором в браузере (дизайн, работа на разных устройствах), а также там, где нужная деталь не отображалась в прочитанном тексте страницы.
 
