@@ -17,6 +17,7 @@
 | Сайт (GitHub Pages) | https://blantblantkursovaya-afk.github.io/site_info_web_electrocars/ |
 | Набор данных (Kaggle) | https://www.kaggle.com/datasets/padmapiyush/global-electric-vehicle-dataset-2023 |
 | Первоисточник (МЭА) | https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer |
+| Макеты страниц (телефон / планшет / ПК) | https://blantblantkursovaya-afk.github.io/site_info_web_electrocars/mockups/ |
 | Ноутбук подготовки данных (Colab) | https://colab.research.google.com/drive/14ah7gj14KzWr6wwoMEM3Z1lqOspZVfJ1?usp=sharing |
 
 ## Страницы
@@ -59,6 +60,7 @@ HTML5, CSS3 (Grid, Flexbox, CSS-переменные, Nested БЭМ), JavaScript
 ├── fonts/             # Montserrat и Open Sans (woff2, локально) + лицензии
 ├── images/            # изображения WebP (480 / 800 / 1200 px)
 │   └── screenshots/   # скриншоты сайта (320 / 768 / 1280 px)
+├── mockups/           # макеты-каркасы 7 страниц для трёх устройств (build.py — генератор)
 ├── js/                # скрипты страниц (ES-модули)
 ├── scripts/           # prepare_data.py: подготовка JSON из xlsx
 ├── vendor/            # Chart.js (локально)
