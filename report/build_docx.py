@@ -132,6 +132,13 @@ def render(md):
             table.append(ln); i += 1; continue
         flush()
         if not ln.strip(): i += 1; continue
+        m = re.match(r'^!\[(.*)\]\((.*)\)\s*$', ln)
+        if m:
+            p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER; p.paragraph_format.keep_with_next = True; p.paragraph_format.line_spacing = 1.0
+            p.add_run().add_picture(os.path.join(HERE, 'chapters', m.group(2)), width=Cm(14))
+            c = doc.add_paragraph(); c.alignment = WD_ALIGN_PARAGRAPH.CENTER; c.paragraph_format.line_spacing = 1.0
+            set_font(c.add_run(m.group(1)), 14, italic=True)
+            i += 1; continue
         m = re.match(r'^(#{1,2}) (.*)', ln)
         if m: heading(m.group(2), len(m.group(1))); i += 1; continue
         if re.match(r'^\*\*(Таблица|Листинг)[^*]*\*\*', ln) and ln.count('**') == 2:
