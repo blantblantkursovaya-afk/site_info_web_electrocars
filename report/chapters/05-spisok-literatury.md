@@ -16,8 +16,5 @@
 14. IEA. Global EV Outlook 2025 [Electronic resource]. — Paris: IEA, 2025. — URL: https://www.iea.org/reports/global-ev-outlook-2025 (access date: `[НУЖНО: дата]`). — Licence: CC BY 4.0.
 15. IEA. Global EV Data Explorer [Electronic resource]. — URL: https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer (access date: `[НУЖНО: дата]`).
 16. Marcotte, E. Responsive Web Design / E. Marcotte. — New York: A Book Apart, 2011. — 150 p.
-17. Meyer, E. A. CSS: The Definitive Guide / E. A. Meyer, E. Weyl. — 5th ed. — Sebastopol: O'Reilly Media, 2023. — `[ПРОВЕРИТЬ: число страниц по бумажному экземпляру]`
-18. Nielsen, J. Usability Engineering / J. Nielsen. — Boston: Academic Press, 1993. `[ПРОВЕРИТЬ: число страниц и издательство по экземпляру]`
-19. Tufte, E. R. The Visual Display of Quantitative Information / E. R. Tufte. — 2nd ed. — Cheshire: Graphics Press, 2001. — 197 p.
-20. W3C. Web Content Accessibility Guidelines (WCAG) 2.1 [Electronic resource]. — W3C Recommendation, 05 June 2018. — URL: https://www.w3.org/TR/WCAG21/ (access date: `[НУЖНО: дата]`).
-21. Wroblewski, L. Mobile First / L. Wroblewski. — New York: A Book Apart, 2011. `[ПРОВЕРИТЬ: число страниц]`
+17. Tufte, E. R. The Visual Display of Quantitative Information / E. R. Tufte. — 2nd ed. — Cheshire: Graphics Press, 2001. — 197 p.
+18. W3C. Web Content Accessibility Guidelines (WCAG) 2.1 [Electronic resource]. — W3C Recommendation, 05 June 2018. — URL: https://www.w3.org/TR/WCAG21/ (access date: `[НУЖНО: дата]`).

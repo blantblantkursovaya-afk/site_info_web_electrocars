@@ -9,7 +9,7 @@
 | `chapters/02-proektirovanie.md` | 2 Проектирование веб-ресурса |
 | `chapters/03-realizaciya.md` | 3 Реализация проекта |
 | `chapters/04-zaklyuchenie.md` | Заключение |
-| `chapters/05-spisok-literatury.md` | Список литературы (20 источников) |
+| `chapters/05-spisok-literatury.md` | Список литературы (18 источников) |
 | `chapters/06…09-prilozhenie-*.md` | Приложения А–Г |
 
 ## Что нужно от автора (помечено `[НУЖНО]` и `[ПРОВЕРИТЬ]` в текстах)
