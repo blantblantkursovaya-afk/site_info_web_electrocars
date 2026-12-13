@@ -1,5 +1,5 @@
-# ПРИЛОЖЕНИЕ Г. Задание на курсовую работу
+## ПРИЛОЖЕНИЕ Г. Задание на курсовую работу
 
-Материалы приложения (задание на курсовую работу) размещены в публичном репозитории проекта на GitHub: https://github.com/blantblantkursovaya-afk/site_info_web_electrocars/blob/main/appendices/G-task.md.
+Материалы размещены на GitHub: https://github.com/blantblantkursovaya-afk/site_info_web_electrocars/blob/main/appendices/G-task.md.
 
 `[НУЖНО: задание на курсовую работу будет добавлено автором после первой проверки]`
